@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login form</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://kit.fontawesome.com/61523b4b4d.js"></script>
+    <script src="login.js"></script>
+</head>
+<body>
+    <section>
+        <h1>Page de connexion</h1>
+
+        <div class="inputBox">
+            <input type="email" placeholder="Adresse email" id="email">
+            <i class="fa-solid fa-envelope"></i>
+        </div>
+
+        <div class="inputBox">
+            <input type="password" placeholder="Mot de passe" id="password">
+            <i class="fa-solid fa-lock"></i>
+        </div>
+
+        <div class="remember-forgot">
+            <label><input type="checkbox" id="remember">Se souvenir de moi</label>
+            <a href="">Mot de passe oublié ?</a>
+        </div>
+
+         <!-- Messages de retour -->
+        <p class="error-msg" id="error-msg"></p>
+        <p class="success-msg" id="success-msg"></p>
+
+        <button class="login-btn"onclick="login()" >Se connecter</button>
+
+        <div class="register-link">
+            <p>Vous n'avez pas de compte ? <a href="Register.html">Inscription</a></p>
+        </div>
+
+
+    </section>
+        
+    
+     
+    
+
+</body>
+</html>

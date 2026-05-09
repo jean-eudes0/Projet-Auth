@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tableau de bord</title>
+    <script src="https://kit.fontawesome.com/61523b4b4d.js"></script>
+    <link rel="stylesheet" href="dashboard.css">
+    <script src="dashboard.js"></script>
+    
+</head>
+<body>
+    <section>
+        <div class="avatar-wrapper">
+            <div class="avatar">
+                <i class="fa-solid fa-user"></i>
+            </div>
+            <p class="welcome-text">Bienvenue sur votre espace</p>
+            <p class="user-name" id="display-name">--</p>
+        </div>
+
+        <hr class="divider">
+
+        <div class="info-card">
+            <i class="fa-solid fa-user"></i>
+            <div class="info-content">
+                <span class="info-label">Nom complet</span>
+                <span class="info-value" id="display-fullname">--</span>
+            </div>
+        </div>
+
+        <div class="info-card">
+            <i class="fa-solid fa-envelope"></i>
+            <div class="info-content">
+                <span class="info-label">Adresse email</span>
+                <span class="info-value" id="display-email">--</span>
+            </div>
+        </div>
+
+        <div class="info-card">
+            <i class="fa-solid fa-clock"></i>
+            <div class="info-content">
+                <span class="info-label">Connecté depuis</span>
+                <span class="info-value" id="display-time">--</span>
+            </div>
+        </div>
+
+        <button class="logout-btn" onclick="logout()">
+            <i class="fa-solid fa-right-from-bracket"></i>
+            Se déconnecter
+        </button>
+
+        <p class="error-msg" id="error-msg">Accès non autorisé. Redirection en cours...</p>
+    </section>
+
+   
+</body>
+</html>
